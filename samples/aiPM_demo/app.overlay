@@ -1,0 +1,9 @@
+/ {
+	chosen {
+		zephyr,shell-uart = &lpuart;
+	};
+};
+
+&lpuart {
+	status = "okay";
+};
